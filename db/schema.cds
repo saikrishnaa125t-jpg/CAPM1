@@ -1,0 +1,33 @@
+Namespace projectinfo;
+
+using { cuid } from '@sap/cds/common';
+
+@assert.Unique:
+    {
+EmployeeID:[EmployeeID]
+    }
+entity EmployeesTable:cuid{
+    //ID:UUID;
+    EmployeeID:String(50) @title : '{i18n>EmployeeID}';
+    name:String(60)@mandatory @title : '{i18n>name}';
+    email:String(70)@assert.format:'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$' @assert.format.message :'Kinldy Provide Correct format of email' @title : '{i18n>email}';
+    Department:String(50)@mandatory @title : '{i18n>Department}';
+    manager:String(60) @title : '{i18n>manager}';
+  TravelRequests:Association to many TravelRequest on TravelRequests.EmployeesTable=$self;
+}
+entity TravelRequest:cuid{
+    //ID:UUID;
+    EmployeesTable: Association to one EmployeesTable;
+    name:String(50);
+    requestNO:String(50) @title : '{i18n>requestNO}';
+    travelFrom:String(50)@mandatory @title : '{i18n>travelFrom}';
+    travelTo:String(50)@mandatory @title : '{i18n>travelTo}';
+    startDate:Date @mandatory @title : '{i18n>startDate}';
+    endDate:Date @mandatory @title : '{i18n>endDate}';
+}
+
+entity ExpenseIteams:cuid{
+    expenseType:String(100) @title :'{i18n>expenseType}';
+    expenseDate:Date @mandatory  @title : '{i18n>expenseDate}';
+    amount:Decimal @title :'{i18n>amount}';
+}

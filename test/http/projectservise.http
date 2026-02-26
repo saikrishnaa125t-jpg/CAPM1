@@ -1,0 +1,134 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### EmployeesTableset
+# @name EmployeesTableset_GET
+GET {{server}}/odata/v4/projectservise/EmployeesTableset
+Authorization: Basic {{username}}:{{password}}
+
+
+### EmployeesTableset
+# @name EmployeesTableset_POST
+POST {{server}}/odata/v4/projectservise/EmployeesTableset
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "16224784-9b8a-41c9-b517-ecee9abb26a3",
+  "EmployeeID": "EmployeeID-16224784",
+  "name": "name-16224784",
+  "email": "create data for regex ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+  "Department": "Department-16224784",
+  "manager": "manager-16224784"
+}
+
+
+### EmployeesTableset
+# @name EmployeesTableset_PATCH
+PATCH {{server}}/odata/v4/projectservise/EmployeesTableset/2283324a-2055-4e4d-943d-6da5a23d76e3
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+
+  "EmployeeID": "AUIFC 9989",
+  "name": " Manikantha",
+  "email": "Manikantha125@gmail.com",
+  "Department": " JS.devolper ",
+  "manager": " Kugan raman "
+}
+
+
+### EmployeesTableset
+# @name EmployeesTableset_DELETE
+DELETE {{server}}/odata/v4/projectservise/EmployeesTableset/16224784-9b8a-41c9-b517-ecee9abb26a3
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### TravelRequestset
+# @name TravelRequestset_GET
+GET {{server}}/odata/v4/projectservise/TravelRequestset
+Authorization: Basic {{username}}:{{password}}
+
+
+### TravelRequestset
+# @name TravelRequestset_POST
+POST {{server}}/odata/v4/projectservise/TravelRequestset
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "25248784-5fe2-43ad-bc95-36dc22dbe959",
+  "requestNO": "requestNO-25248784",
+  "travelFFrom": "travelFFrom-25248784",
+  "travelTo": "travelTo-25248784",
+  "startDate": "2015-05-17",
+  "endDate": "2023-09-18"
+}
+
+
+### TravelRequestset
+# @name TravelRequestset_PATCH
+PATCH {{server}}/odata/v4/projectservise/TravelRequestset/25248784-5fe2-43ad-bc95-36dc22dbe959
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "25248784-5fe2-43ad-bc95-36dc22dbe959",
+  "requestNO": "requestNO-25248784",
+  "travelFFrom": "travelFFrom-25248784",
+  "travelTo": "travelTo-25248784",
+  "startDate": "2015-05-17",
+  "endDate": "2023-09-18"
+}
+
+
+### TravelRequestset
+# @name TravelRequestset_DELETE
+DELETE {{server}}/odata/v4/projectservise/TravelRequestset/25248784-5fe2-43ad-bc95-36dc22dbe959
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### ExpenseIteamsset
+# @name ExpenseIteamsset_GET
+GET {{server}}/odata/v4/projectservise/ExpenseIteamsset
+Authorization: Basic {{username}}:{{password}}
+
+
+### ExpenseIteamsset
+# @name ExpenseIteamsset_POST
+POST {{server}}/odata/v4/projectservise/ExpenseIteamsset
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "25444317-222c-4ed5-a1cd-629095c328c8",
+  "expenseType": "expenseType-25444317",
+  "expenseDate": "2018-11-29",
+  "amount": 94.97
+}
+
+
+### ExpenseIteamsset
+# @name ExpenseIteamsset_PATCH
+PATCH {{server}}/odata/v4/projectservise/ExpenseIteamsset/25444317-222c-4ed5-a1cd-629095c328c8
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "25444317-222c-4ed5-a1cd-629095c328c8",
+  "expenseType": "expenseType-25444317",
+  "expenseDate": "2018-11-29",
+  "amount": 94.97
+}
+
+
+### ExpenseIteamsset
+# @name ExpenseIteamsset_DELETE
+DELETE {{server}}/odata/v4/projectservise/ExpenseIteamsset/25444317-222c-4ed5-a1cd-629095c328c8
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
