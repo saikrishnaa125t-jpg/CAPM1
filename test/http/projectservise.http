@@ -18,26 +18,35 @@ Authorization: Basic {{username}}:{{password}}
 {
   "ID": "16224784-9b8a-41c9-b517-ecee9abb26a3",
   "EmployeeID": "EmployeeID-16224784",
-  "name": "name-16224784",
-  "email": "create data for regex ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+  "name":"Kumar",
+  "email": "johnbaniyan123@gmail.com",
   "Department": "Department-16224784",
-  "manager": "manager-16224784"
+  "manager": "manager-16224784",
+  "TravelRequests":[{
+   "name": "Ajay",
+      "requestNO": "chennai",
+      "travelFrom": "Vijayawada",
+      "travelTo": "2025-03-01",
+      "startDate": "2012-10-04",
+      "endDate": "2025-05-23"
+  }]
+   
 }
 
 
 ### EmployeesTableset
 # @name EmployeesTableset_PATCH
-PATCH {{server}}/odata/v4/projectservise/EmployeesTableset/2283324a-2055-4e4d-943d-6da5a23d76e3
+PATCH {{server}}/odata/v4/projectservise/EmployeesTableset/2043579a-ff79-44fa-9e21-4d4d8ee42562
 Content-Type: application/json
 Authorization: Basic {{username}}:{{password}}
 
 {
 
-  "EmployeeID": "AUIFC 9989",
-  "name": " Manikantha",
-  "email": "Manikantha125@gmail.com",
-  "Department": " JS.devolper ",
-  "manager": " Kugan raman "
+  "EmployeeID": "CUID 7890",
+  "name": " Mastan",
+  "email": "Mastanrock1123@gmail.com",
+  "Department": " SAP Securities ",
+  "manager": "  ALi "
 }
 
 
