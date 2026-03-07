@@ -3,14 +3,13 @@ Namespace projectinfo;
 using { cuid } from '@sap/cds/common';
 
 type Teja:String(40);
-
-@assert.Unique:
-    {
+@assert.unique:
+{
 EmployeeID:[EmployeeID]
-    }
+}
 entity EmployeesTable:cuid{
     //ID:UUID;
-    EmployeeID:Teja @title : '{i18n>EmployeeID}';
+    EmployeeID:String(60) @title : '{i18n>EmployeeID}';
     name:String(60)@mandatory @title : '{i18n>name}';
     email:String(70)@assert.format:'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$' @assert.format.message :'Kinldy Provide Correct format of email' @title : '{i18n>email}';
     Department:String(50)@mandatory @title : '{i18n>Department}';

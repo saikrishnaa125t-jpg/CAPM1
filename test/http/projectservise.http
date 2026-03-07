@@ -16,18 +16,18 @@ Content-Type: application/json
 Authorization: Basic {{username}}:{{password}}
 
 {
-  "ID": "16224784-9b8a-41c9-b517-ecee9abb26a3",
-  "EmployeeID": "EmployeeID-16224784",
-  "name":"Kumar",
+  
+  "EmployeeID": "522001",
+  "name":"kumar",
   "email": "johnbaniyan123@gmail.com",
   "Department": "Department-16224784",
   "manager": "manager-16224784",
   "TravelRequests":[{
    "name": "Ajay",
-      "requestNO": "chennai",
-      "travelFrom": "Vijayawada",
+      "requestNO": "cennai",
+      "travelFrom": "Vijyawada",
       "travelTo": "2025-03-01",
-      "startDate": "2012-10-04",
+      "startDate": "2025-03-01",
       "endDate": "2025-05-23"
   }]
    
@@ -70,12 +70,12 @@ Content-Type: application/json
 Authorization: Basic {{username}}:{{password}}
 
 {
-  "ID": "25248784-5fe2-43ad-bc95-36dc22dbe959",
+  
   "requestNO": "requestNO-25248784",
-  "travelFFrom": "travelFFrom-25248784",
+  "travelFrom": " hydrja",
   "travelTo": "travelTo-25248784",
-  "startDate": "2015-05-17",
-  "endDate": "2023-09-18"
+  "startDate": "2015-05-29",
+  "endDate": "2025-05-30"
 }
 
 
@@ -97,7 +97,7 @@ Authorization: Basic {{username}}:{{password}}
 
 ### TravelRequestset
 # @name TravelRequestset_DELETE
-DELETE {{server}}/odata/v4/projectservise/TravelRequestset/25248784-5fe2-43ad-bc95-36dc22dbe959
+DELETE {{server}}/odata/v4/projectservise/TravelRequestset/86805287-db97-4465-8835-6954d6491968
 Content-Type: application/json
 Authorization: Basic {{username}}:{{password}}
 
@@ -118,7 +118,7 @@ Authorization: Basic {{username}}:{{password}}
   "ID": "25444317-222c-4ed5-a1cd-629095c328c8",
   "expenseType": "expenseType-25444317",
   "expenseDate": "2018-11-29",
-  "amount": 94.97
+  "amount": 6
 }
 
 
