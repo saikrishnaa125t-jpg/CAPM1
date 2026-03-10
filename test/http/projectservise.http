@@ -115,10 +115,13 @@ Content-Type: application/json
 Authorization: Basic {{username}}:{{password}}
 
 {
-  "ID": "25444317-222c-4ed5-a1cd-629095c328c8",
+  
   "expenseType": "expenseType-25444317",
   "expenseDate": "2018-11-29",
-  "amount": 6
+  "iteams":"140",
+  "prize":"50"
+  
+  
 }
 
 

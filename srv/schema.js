@@ -1,4 +1,5 @@
 const cds = require('@sap/cds')
+const { UPSERT } = require('@sap/cds/lib/ql/cds-ql')
 const { format } = require('express/lib/response')
 
 module.exports = class projectservise extends cds.ApplicationService { init() {
@@ -16,7 +17,7 @@ module.exports = class projectservise extends cds.ApplicationService { init() {
    debugger;
     if(req.data.startDate  < req.data.endDate){
       debugger;
-     req.error('ednd date') 
+     req.error('Please provide a valid date ') 
     }
   console.log('Before CREATE/UPDATE TravelRequestset', req.data)
   })
@@ -38,13 +39,20 @@ module.exports = class projectservise extends cds.ApplicationService { init() {
     console.log('After READ TravelRequestset', travelRequestset)
   })
   this.before (['CREATE', 'UPDATE'], ExpenseIteamsset, async (req) => {
-    debugger;
-    if(req.data.amount <= "0" && req.data.amount <= "-1"){
+   
+    if(req.data.amount <= 0 ){
       req.error('not valid below zero or negative Values ')
     }
     console.log('Before CREATE/UPDATE ExpenseIteamsset', req.data)
   })
   this.after ('READ', ExpenseIteamsset, async (expenseIteamsset, req) => {
+    debugger;
+    let data =await UPSERT.into("expenseIteamsset").entries({prize:55,
+    iteams:30})
+        if(req.data.Totalamount = req.data.prize*req.data.iteams)
+        req.notify("amount updated succesfully") 
+      
+    
     console.log('After READ ExpenseIteamsset', expenseIteamsset)
   })
 
