@@ -1,5 +1,4 @@
 const cds = require('@sap/cds')
-const { UPSERT } = require('@sap/cds/lib/ql/cds-ql')
 const { format } = require('express/lib/response')
 
 module.exports = class projectservise extends cds.ApplicationService { init() {
@@ -39,17 +38,16 @@ module.exports = class projectservise extends cds.ApplicationService { init() {
     console.log('After READ TravelRequestset', travelRequestset)
   })
   this.before (['CREATE', 'UPDATE'], ExpenseIteamsset, async (req) => {
-   
+    debugger;
     if(req.data.amount <= 0 ){
       req.error('not valid below zero or negative Values ')
     }
     console.log('Before CREATE/UPDATE ExpenseIteamsset', req.data)
   })
-  this.after ('READ', ExpenseIteamsset, async (expenseIteamsset, req) => {
+  this.after ('READ',ExpenseIteamsset,async (expenseIteamsset, req)=> {
     debugger;
-    let data =await UPSERT.into("expenseIteamsset").entries({prize:55,
-    iteams:30})
-        if(req.data.Totalamount = req.data.prize*req.data.iteams)
+      const data = await UPSERT.into('expenseIteamsset').entries({ID:req.ID})
+        if(req.results.Totalamount = req.results.prize*req.results.iteams)
         req.notify("amount updated succesfully") 
       
     

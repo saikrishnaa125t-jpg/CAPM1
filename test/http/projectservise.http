@@ -105,6 +105,7 @@ Authorization: Basic {{username}}:{{password}}
 ### ExpenseIteamsset
 # @name ExpenseIteamsset_GET
 GET {{server}}/odata/v4/projectservise/ExpenseIteamsset
+Content-Type: application/json
 Authorization: Basic {{username}}:{{password}}
 
 
@@ -118,7 +119,7 @@ Authorization: Basic {{username}}:{{password}}
   
   "expenseType": "expenseType-25444317",
   "expenseDate": "2018-11-29",
-  "iteams":"140",
+  "iteams":"300",
   "prize":"50"
   
   
