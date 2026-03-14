@@ -7,4 +7,5 @@ service projectservise {
     entity ExpenseIteamsset as projection on projectinfo.ExpenseIteams;
 
     function getEmployeesTablemail(ID:UUID) returns String;
+    function getprojectHours() returns Integer;
 }

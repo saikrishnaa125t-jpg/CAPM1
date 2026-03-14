@@ -1,5 +1,6 @@
 const cds = require('@sap/cds')
-const { SELECT } = require('@sap/cds/lib/ql/cds-ql')
+const { SELECT, UPDATE } = require('@sap/cds/lib/ql/cds-ql')
+const { results } = require('@sap/cds/lib/utils/cds-utils')
 const { format } = require('express/lib/response')
 
 module.exports = class projectservise extends cds.ApplicationService { init() {
@@ -45,19 +46,25 @@ module.exports = class projectservise extends cds.ApplicationService { init() {
     }
     console.log('Before CREATE/UPDATE ExpenseIteamsset', req.data)
   })
-  this.after ('READ',ExpenseIteamsset,async (expenseIteamsset, req)=> {
+  this.after ('READ',ExpenseIteamsset,async (results,req)=>{
     debugger;
-      const data = await UPSERT.into('expenseIteamsset').entries({ID:req.ID})
-        if(req.results.Totalamount = req.results.prize*req.results.iteams)
-        req.notify("amount updated succesfully") 
+    const data = Array.isArray(results)?results:[results];
+     for(let iteam of data){
+      iteam.Totalamount = iteam.prize*iteam.iteams;
+      await UPDATE(ExpenseIteamsset).set({Totalamount:iteam.Totalamount}).where({ID:iteam.ID})
+     }
       
     
-    console.log('After READ ExpenseIteamsset', expenseIteamsset)
+    console.log('After READ ExpenseIteamsset', results);
   })
      this.on('getEmployeesTablemail', async (req)=>{
     const data = await SELECT.one.from(EmployeesTableset).where({ID:req.data.ID})
     return data.email
-     })
+     }) 
     
+     this.on('getprojectHours', async (req)=>{
+       const data = await SELECT.one.from(ExpenseIteamsset).columns('Avg(Hours)');
+       return data
+     })
   return super.init()
 }}

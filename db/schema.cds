@@ -33,7 +33,7 @@ entity ExpenseIteams:cuid {
     TravelRequest:Association to TravelRequest;
     expenseType:String(100) @title :'{i18n>expenseType}';
     expenseDate:Date @mandatory  @title : '{i18n>expenseDate}';
-   amount:Decimal(13,2) @title :'{i18n>amount}';
+     Hours:Integer;
     prize:Integer;
     iteams:Integer;
     Totalamount:Decimal(13,2);

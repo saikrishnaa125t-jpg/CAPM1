@@ -151,3 +151,9 @@ Authorization: Basic {{username}}:{{password}}
 GET {{server}}/odata/v4/projectservise/getEmployeesTablemail(ID='2043579a-ff79-44fa-9e21-4d4d8ee42562')
 Content-Type: application/json
 Authorization: Basic {{username}}:{{password}}
+
+### Function
+# @name getprojectHours
+GET {{server}}/odata/v4/projectservise/getprojectHours 
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
