@@ -6,4 +6,5 @@ service projectservise {
     entity TravelRequestset as projection on projectinfo.TravelRequest;
     entity ExpenseIteamsset as projection on projectinfo.ExpenseIteams;
 
+    function getEmployeesTablemail(ID:UUID) returns String;
 }

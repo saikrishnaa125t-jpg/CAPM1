@@ -1,4 +1,5 @@
 const cds = require('@sap/cds')
+const { SELECT } = require('@sap/cds/lib/ql/cds-ql')
 const { format } = require('express/lib/response')
 
 module.exports = class projectservise extends cds.ApplicationService { init() {
@@ -53,7 +54,10 @@ module.exports = class projectservise extends cds.ApplicationService { init() {
     
     console.log('After READ ExpenseIteamsset', expenseIteamsset)
   })
-
-
+     this.on('getEmployeesTablemail', async (req)=>{
+    const data = await SELECT.one.from(EmployeesTableset).where({ID:req.data.ID})
+    return data.email
+     })
+    
   return super.init()
 }}

@@ -145,3 +145,9 @@ Authorization: Basic {{username}}:{{password}}
 DELETE {{server}}/odata/v4/projectservise/ExpenseIteamsset/25444317-222c-4ed5-a1cd-629095c328c8
 Content-Type: application/json
 Authorization: Basic {{username}}:{{password}}
+
+### Function
+# @name getEmployeesTablemail
+GET {{server}}/odata/v4/projectservise/getEmployeesTablemail(ID='2043579a-ff79-44fa-9e21-4d4d8ee42562')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
