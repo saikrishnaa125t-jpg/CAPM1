@@ -1,5 +1,6 @@
-ID,EmployeeID,name,email,Department,manager
-2043579a-ff79-44fa-9e21-4d4d8ee42562,EmployeeID-204357, Praveen kumar pj,naveenmumar@gmail.com,Department-204357,manager-204357
-2043582d-5425-4912-be4f-441467745509,EmployeeID-204358,Harsha,Harsha123@gmail.com,Department-204358,manager-204358
-20435983-a420-4cff-ae39-fddf71ecb85a,EmployeeID-204359,Jaswanth,Jaswanth234@gmail.com,Department-204359,manager-204359
-20436084-dcd5-4297-86cb-32373ec120c6,EmployeeID-204360, Priyanka,priyanka@gmail.com,Department-204360,manager-204360
+ID,EmployeeID,name,email,Department_code,manager,salary
+49907562-dfac-4393-894f-4d616a05d25f,EmployeeID-4990756,Ashok,"Ashok@123gmail.com",SAP Seniour consultent,Manasa,10000
+49907579-8b82-4249-bee4-45f4c5b7392b,EmployeeID-4990757,Harsha,"harshakk@gmail.com",SAP ABAP,ALIF,20000
+4990758f-f562-4d08-a6df-a07cef3fb1c6,EmployeeID-4990758,Jaswanth,"Jaswanth113@gmail.com",SCICOM COUstmer support,kugan ramaman,30000
+49907592-5fd0-4fef-ae64-d96029a22113,EmployeeID-4990759,Priya,"priyanksai@gmail.com",DATA SCIENCE,Lavanya,40000
+49907602-3708-434a-bffc-6644210def76,EmployeeID-4990760,Teja,"saikrishnaa125t@gmail.com",SAP BTP CAPM,Ranjana,20000

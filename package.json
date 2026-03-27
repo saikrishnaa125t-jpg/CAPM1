@@ -1,10 +1,12 @@
 {
-  "name": "CAMP1",
+  "name": "capm1",
   "version": "1.0.0",
   "description": "A simple CAP project.",
   "dependencies": {
     "@sap/cds": "^9",
-    "express": "^4"
+    "@sap/xssec": "^4",
+    "express": "^4",
+    "update": "^0.7.4"
   },
   "devDependencies": {
     "@cap-js/sqlite": "^2",
@@ -20,5 +22,31 @@
   ],
   "sapux": [
     "app/employedetails"
-  ]
+  ],
+  "cds": {
+    "requires": {
+      "[production]": {
+        "auth": "xsuaa"
+      },
+      "[devlopement]": {
+        "auth": {
+      "kind": "mocked",
+        "users": {
+          "Teja": {
+            "password": "123",
+            "roles": [
+              "Manager"
+            ]
+          },
+          "Kumar": {
+            "password": "123",
+            "roles": [
+              "Admin"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
 }

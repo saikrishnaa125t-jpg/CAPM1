@@ -105,6 +105,11 @@
           "pattern": "EmployeesTableset({key}):?query:",
           "name": "EmployeesTablesetObjectPage",
           "target": "EmployeesTablesetObjectPage"
+        },
+        {
+          "name": "EmployeesTableset_TravelRequestsObjectPage",
+          "pattern": "EmployeesTableset({key})/TravelRequests({TravelRequestsKey}):?query:",
+          "target": "EmployeesTableset_TravelRequestsObjectPage"
         }
       ],
       "targets": {
@@ -129,7 +134,8 @@
                     "type": "ResponsiveTable"
                   }
                 }
-              }
+              },
+              "initialLoad": "Enabled"
             }
           }
         },
@@ -140,7 +146,41 @@
           "options": {
             "settings": {
               "editableHeaderContent": false,
-              "contextPath": "/EmployeesTableset"
+              "contextPath": "/EmployeesTableset",
+              "controlConfiguration": {
+                "TravelRequests/@com.sap.vocabularies.UI.v1.LineItem#Emlployeinformation": {
+                  "tableSettings": {
+                    "enableExport": false,
+                    "disableCopyToClipboard": false,
+                    "enableFullScreen": true,
+                    "enableMassEdit": true
+                  },
+                  "actions": {
+                    "DataFieldForAction::projectservise.EntityContainer::promoteemploye": {
+                      "enableOnSelect": "multi"
+                    }
+                  }
+                }
+              },
+              "navigation": {
+                "TravelRequests": {
+                  "detail": {
+                    "route": "EmployeesTableset_TravelRequestsObjectPage"
+                  }
+                }
+              },
+              "variantManagement": "Control"
+            }
+          }
+        },
+        "EmployeesTableset_TravelRequestsObjectPage": {
+          "type": "Component",
+          "id": "EmployeesTableset_TravelRequestsObjectPage",
+          "name": "sap.fe.templates.ObjectPage",
+          "options": {
+            "settings": {
+              "navigation": {},
+              "contextPath": "/EmployeesTableset/TravelRequests"
             }
           }
         }
