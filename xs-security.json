@@ -14,7 +14,7 @@
   "attributes": [],
   "role-templates": [
     {
-      "name": "Admin",
+      "name": "AdminRole",
       "description": "generated",
       "scope-references": [
         "$XSAPPNAME.Admin"
@@ -22,7 +22,7 @@
       "attribute-references": []
     },
     {
-      "name": "Manager",
+      "name": "ManagerRole",
       "description": "generated",
       "scope-references": [
         "$XSAPPNAME.Manager"

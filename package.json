@@ -1,5 +1,5 @@
 {
-  "name": "capm1",
+  "name": "projectinfo",
   "version": "1.0.0",
   "description": "A simple CAP project.",
   "dependencies": {
@@ -28,20 +28,20 @@
       "[production]": {
         "auth": "xsuaa"
       },
-      "[devlopement]": {
+      "[developement]": {
         "auth": {
       "kind": "mocked",
         "users": {
           "Teja": {
             "password": "123",
             "roles": [
-              "Manager"
+              "ManagerRole"
             ]
           },
           "Kumar": {
             "password": "123",
             "roles": [
-              "Admin"
+              "AdminRole"
             ]
           }
         }
